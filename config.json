@@ -1,0 +1,47 @@
+{
+  "chain": "arbitrum",
+  "chain_id": 42161,
+  "protocol": "uniswap_v3",
+  "pool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+  "fee_tier": 500,
+  "token0": {
+    "symbol": "WETH",
+    "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+  },
+  "token1": {
+    "symbol": "USDC",
+    "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+  },
+  "attestation": {
+    "pool": "4197d9d9b2e993737f8981f158e82fc4bea5a0376014ca2a67905918abe4a915",
+    "tokens": "2c9de4cb7c222dbfe743ad49e2c71971e1ffb9b2b08cf73f34e2e8bb25bc2713",
+    "source": "4260a8eef784f40d2233279b8cc48cd342ef7171f1c10a82403651cf22741f1e"
+  },
+  "portfolio_pct": "0.10",
+  "balance_utilization_pct": "0.95",
+  "range_half_width_pct": "0.10",
+  "stop_loss_pct": "0.10",
+  "max_slippage": "0.005",
+  "twap_window_seconds": 300,
+  "min_entry_value_pct_of_portfolio": "0.001",
+  "force_action": "",
+  "force_position_id": null,
+  "token_funding": [
+    {
+      "symbol": "WETH",
+      "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "amount": "3",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "USDC",
+      "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "amount": "3",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "5",
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831": "15000"
+  }
+}

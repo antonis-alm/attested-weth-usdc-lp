@@ -1,0 +1,5 @@
+{
+  "display_name": "Attested Exact-Pool WETH/USDC LP",
+  "description": "Read-only operator view for the attested Arbitrum Uniswap V3 WETH/USDC exact-pool LP, including binding validation, managed NFT state, controls, and teardown outcome.",
+  "icon": "🔒"
+}
